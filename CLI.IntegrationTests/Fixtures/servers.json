@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "France #1",
+    "load": 25,
+    "status": "online"
+  },
+  {
+    "id": 2,
+    "name": "France #2",
+    "load": 42,
+    "status": "online"
+  }
+]
